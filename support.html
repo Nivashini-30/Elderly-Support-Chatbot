@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="support_page_title">Elder Buddy - Support</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="support-page">
+    <header>
+        <div class="logo">
+            <h2 data-translate="title">Elder Buddy</h2>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-translate="nav_home">Home</a></li>
+                <li><a href="support.html" data-translate="nav_support">Support</a></li>
+                <li><a href="health.html" data-translate="nav_health">Health Tips</a></li>
+                <li><a href="checklist.html" data-translate="nav_checklist">Checklist</a></li>
+                <li><a href="chatbot.html" data-translate="nav_chatbot">Chatbot</a></li>
+            </ul>
+        </nav>
+        <div class="language-selector">
+            <select id="language-select">
+                <option value="en">English</option>
+                <option value="ta">தமிழ் (Tamil)</option>
+                <option value="te">తెలుగు (Telugu)</option>
+                <option value="hi">हिंदी (Hindi)</option>
+            </select>
+        </div>
+    </header>
+
+    <main class="container fade-in">
+        <h1 data-translate="support_title">Support Information</h1>
+
+        <div class="card">
+            <h2 data-translate="orgs_title">Official Elderly Support Organizations</h2>
+            <ul style="list-style: none; padding-left: 0;">
+                <li style="margin-bottom: 10px;"><strong data-translate="org_helpage">HelpAge India:</strong> 1800-180-1253</li>
+                <li style="margin-bottom: 10px;"><strong data-translate="org_agewell">Agewell Foundation:</strong> +91-11-29836486</li>
+                <li style="margin-bottom: 10px;"><strong data-translate="org_dignity">Dignity Foundation:</strong> +91-22-61381100</li>
+                <li style="margin-bottom: 10px;"><strong data-translate="org_senior_helpline">Senior Citizens Helpline:</strong> 14567</li>
+                <li style="margin-bottom: 10px;"><strong data-translate="org_silver_innings">Silver Inning Foundation:</strong> +91-9987104297</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2 data-translate="laws_title">Acts / Laws protecting elderly people</h2>
+            <ul style="list-style: none; padding-left: 0;">
+                <li><strong data-translate="law_maintenance_act">Maintenance and Welfare of Parents and Senior Citizens Act, 2007</strong> - <span data-translate="law_maintenance_desc">Ensures maintenance and welfare of senior citizens</span></li>
+                <li><strong data-translate="law_national_policy">National Policy on Older Persons, 1999</strong> - <span data-translate="law_national_policy_desc">Focuses on the welfare of senior citizens</span></li>
+                <li><strong data-translate="law_ipop">Integrated Programme for Older Persons (IPOP)</strong> - <span data-translate="law_ipop_desc">Provides financial assistance to NGOs for senior citizen welfare</span></li>
+                <li><strong data-translate="law_rashtriya_yojana">Rashtriya Vayoshri Yojana</strong> - <span data-translate="law_rashtriya_desc">Provides aids and assistive devices to senior citizens</span></li>
+            </ul>
+        </div>
+
+        <div class="card" style="background-color: var(--pastel-green);">
+            <h2 data-translate="emergency_title">Emergency Family Contact Storage</h2>
+            <form id="emergency-contact-form">
+                <div class="form-group">
+                    <label for="contact-name" data-translate="name">Name:</label>
+                    <input type="text" id="contact-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-relation" data-translate="relationship">Relationship:</label>
+                    <input type="text" id="contact-relation" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-phone" data-translate="phone">Phone Number:</label>
+                    <input type="tel" id="contact-phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-email" data-translate="email">Email ID:</label>
+                    <input type="email" id="contact-email">
+                </div>
+                <button type="submit" class="btn btn-primary" data-translate="save_contact">Save Contact</button>
+            </form>
+
+            <div id="saved-contacts" style="margin-top: 20px;">
+                <!-- Contacts will be displayed here -->
+            </div>
+        </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/support.js"></script>
+</body>
+
+</html>

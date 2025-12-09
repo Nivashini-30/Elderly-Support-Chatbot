@@ -1,0 +1,369 @@
+:root {
+    /* Pastel Palette - Lighter Tones */
+    --pastel-blue: #C1D9F0;
+    --pastel-green: #B4E0B4;
+    --pastel-orange: #FFD8A0;
+    --pastel-yellow: #FFEEAD;
+    --pastel-pink: #FFE1F0;
+    --pastel-lavender: #D4B8E0;
+    --glass-bg: rgba(255, 255, 255, 0.25);
+    --glass-border: rgba(255, 255, 255, 0.4);
+    --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+
+    /* Text Colors - Darker for better contrast */
+    --text-dark: #2C3E50;
+    --text-medium: #34495E;
+    --text-light: #5D6D7E;
+    --white: #FFFFFF;
+
+    /* Spacing */
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+
+    /* Fonts */
+    --font-family: 'Inter', sans-serif;
+    --font-size-base: 18px;
+    /* Larger for elderly */
+    --font-size-lg: 24px;
+    --font-size-xl: 32px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    color: var(--text-dark);
+    background-color: #f9f9f9;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography */
+h1,
+h2,
+h3 {
+    margin-bottom: var(--spacing-md);
+    color: var(--text-dark);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 2.5rem;
+}
+
+h3 {
+    font-size: 2rem;
+}
+
+p {
+    margin-bottom: var(--spacing-md);
+    color: var(--text-medium);
+    line-height: 1.6;
+}
+
+/* Layout */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--spacing-lg);
+}
+
+header {
+    padding: var(--spacing-md) 5%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.8);
+    transition: background 0.3s ease;
+}
+
+/* Page-specific header colors */
+body.home-page header {
+    background: linear-gradient(135deg, #e1f5fe 0%, #bbdefb 100%);
+}
+
+/* Light Blue */
+body.support-page header {
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+}
+
+/* Green */
+body.health-page header {
+    background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+}
+
+/* Orange */
+body.checklist-page header {
+    background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+}
+
+/* Purple */
+body.chatbot-page header {
+    background: linear-gradient(135deg, #e8eaf6 0%, #c5cae9 100%);
+}
+
+/* Blue-Purple */
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.9);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    color: var(--pastel-orange);
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: var(--spacing-md) var(--spacing-xl);
+    border: none;
+    border-radius: 50px;
+    font-size: var(--font-size-lg);
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary {
+    background-color: var(--pastel-blue);
+    color: var(--text-dark);
+}
+
+.btn-secondary {
+    background-color: var(--pastel-green);
+    color: var(--text-dark);
+}
+
+/* Forms */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: var(--font-size-base);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--pastel-blue);
+    outline: none;
+}
+
+/* Cards */
+.card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+    transition: all 0.3s ease;
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Add subtle gradient overlay */
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0.1) 100%);
+    z-index: -1;
+    border-radius: inherit;
+}
+
+.card h3 {
+    color: var(--text-dark);
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: var(--text-medium);
+    margin-bottom: 0;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Page Specific Themes */
+body.home-page {
+    background: linear-gradient(135deg, #E6F3FF 0%, #F0F8FF 100%);
+}
+
+body.support-page {
+    background: linear-gradient(135deg, #E8F8E8 0%, #F0FFF0 100%);
+}
+
+body.health-page {
+    background: linear-gradient(135deg, #FFF5E6 0%, #FFFAF0 100%);
+}
+
+body.checklist-page {
+    background: linear-gradient(135deg, #F5E8FF 0%, #F9F0FF 100%);
+}
+
+body.chatbot-page {
+    background: linear-gradient(135deg, #FFE6F2 0%, #FFF0F5 100%);
+}
+
+/* Add subtle noise texture for better glass effect */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05' /%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* Accessibility */
+.large-text {
+    font-size: 1.2em;
+}
+
+/* Chatbot Specific */
+.chat-container {
+    height: 60vh;
+    overflow-y: auto;
+    background-color: var(--white);
+    border-radius: 20px;
+    padding: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.chat-message {
+    margin-bottom: var(--spacing-md);
+    padding: var(--spacing-md);
+    border-radius: 20px;
+    max-width: 80%;
+    word-wrap: break-word;
+}
+
+.user-message {
+    background-color: var(--pastel-blue);
+    margin-left: auto;
+    border-bottom-right-radius: 5px;
+}
+
+.bot-message {
+    background-color: var(--pastel-pink);
+    margin-right: auto;
+    border-bottom-left-radius: 5px;
+}
+
+.chat-controls {
+    display: flex;
+    gap: var(--spacing-sm);
+    align-items: center;
+}
+
+.chat-input {
+    flex-grow: 1;
+    margin-bottom: 0;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: var(--spacing-sm);
+    border-radius: 50%;
+    transition: background-color 0.2s;
+}
+
+.icon-btn:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    .container {
+        padding: var(--spacing-md);
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+}

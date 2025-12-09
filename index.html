@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elder Buddy - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home-page">
+    <header>
+        <div class="logo">
+            <h2 data-translate="title">Elder Buddy</h2>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-translate="nav_home">Home</a></li>
+                <li><a href="support.html" data-translate="nav_support">Support</a></li>
+                <li><a href="health.html" data-translate="nav_health">Health Tips</a></li>
+                <li><a href="checklist.html" data-translate="nav_checklist">Checklist</a></li>
+                <li><a href="chatbot.html" data-translate="nav_chatbot">Chatbot</a></li>
+            </ul>
+        </nav>
+        <div class="language-selector">
+            <select id="language-select">
+                <option value="en">English</option>
+                <option value="ta">தமிழ் (Tamil)</option>
+                <option value="te">తెలుగు (Telugu)</option>
+                <option value="hi">हिंदी (Hindi)</option>
+            </select>
+        </div>
+    </header>
+    <main class="container fade-in">
+        <section class="hero" style="text-align: center; padding: 50px 0;">
+            <h1 data-translate="title" style="color: #618bbd; font-size: 4rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.1); font-weight: 700;">Elder Buddy</h1>
+            <h3 data-translate="tagline" style="color: var(--text-light); font-style: italic;">Support you can Trust, Comfort you can feel.</h3>
+            <br>
+            <a href="chatbot.html" class="btn btn-primary" data-translate="open_chatbot">Open Chatbot</a>
+        </section>
+        <section class="info-cards" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+            <div class="card" style="background-color: var(--pastel-yellow);">
+                <h3 data-translate="who_can_use">Who can use Elder Buddy?</h3>
+                <p data-translate="who_can_use_desc">Designed specifically for seniors who want to stay independent and connected.</p>
+            </div>
+            <div class="card" style="background-color: var(--pastel-green);">
+                <h3 data-translate="what_learn">What can you learn?</h3>
+                <p data-translate="what_learn_desc">Health tips, safety guidelines, and digital literacy in a simple way.</p>
+            </div>
+            <div class="card" style="background-color: var(--pastel-pink);">
+                <h3 data-translate="how_helps">How it helps Elder People?</h3>
+                <p data-translate="how_helps_desc">Provides a companion for reminders, information, and friendly conversation.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elder Buddy - Checklist</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="checklist-page">
+    <header>
+        <div class="logo">
+            <h2 data-translate="title">Elder Buddy</h2>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-translate="nav_home">Home</a></li>
+                <li><a href="support.html" data-translate="nav_support">Support</a></li>
+                <li><a href="health.html" data-translate="nav_health">Health Tips</a></li>
+                <li><a href="checklist.html" data-translate="nav_checklist">Checklist</a></li>
+                <li><a href="chatbot.html" data-translate="nav_chatbot">Chatbot</a></li>
+            </ul>
+        </nav>
+        <div class="language-selector">
+            <select id="language-select">
+                <option value="en">English</option>
+                <option value="ta">தமிழ் (Tamil)</option>
+                <option value="te">తెలుగు (Telugu)</option>
+                <option value="hi">हिंदी (Hindi)</option>
+            </select>
+        </div>
+    </header>
+
+    <main class="container fade-in">
+        <h1 data-translate="checklist_title">Personal Checklist & Reminders</h1>
+
+        <div class="card" style="background-color: var(--pastel-lavender);">
+            <h2 data-translate="checklist_creator">Checklist Creator</h2>
+            <form id="checklist-form">
+                <label data-translate="task_desc">Task Description</label>
+                <input type="text" id="check-desc" required>
+
+                <div style="display: flex; gap: 10px; margin-bottom: 10px;">
+                    <div style="flex: 1;">
+                        <label data-translate="date">Date</label>
+                        <input type="date" id="check-date" required>
+                    </div>
+                    <div style="flex: 1;">
+                        <label data-translate="time">Time</label>
+                        <input type="time" id="check-time" required>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 10px; margin-bottom: 10px;">
+                    <div style="flex: 1;">
+                        <label>Checklist Type</label>
+                        <select id="check-type" required style="width: 100%; padding: 8px; border-radius: 4px; border: 1px solid #ddd;">
+                            <option value="morning">🌅 Morning</option>
+                            <option value="night">🌙 Night</option>
+                        </select>
+                    </div>
+                    <div style="flex: 1;">
+                        <label data-translate="repetition">Repetition</label>
+                        <select id="check-repeat" style="width: 100%; padding: 8px; border-radius: 4px; border: 1px solid #ddd;">
+                            <option value="None">None</option>
+                            <option value="Daily">Daily</option>
+                            <option value="Weekdays">Weekdays</option>
+                            <option value="Weekends">Weekends</option>
+                            <option value="Weekly">Weekly</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary" data-translate="add_checklist">Add to Checklist</button>
+            </form>
+
+            <h3 data-translate="view_checklist" style="margin-top: 20px;">View Saved Checklist</h3>
+            <div id="saved-checklist"></div>
+        </div>
+
+        <div class="card" style="background-color: var(--pastel-lavender);">
+            <h2 data-translate="reminder_system">Reminder System</h2>
+            <form id="reminder-form">
+                <label data-translate="task_desc">Task Description</label>
+                <input type="text" id="rem-desc" required>
+
+                <div style="display: flex; gap: 10px;">
+                    <div style="flex: 1;">
+                        <label data-translate="date">Date</label>
+                        <input type="date" id="rem-date" required>
+                    </div>
+                    <div style="flex: 1;">
+                        <label data-translate="time">Time</label>
+                        <input type="time" id="rem-time" required>
+                    </div>
+                </div>
+
+                <label data-translate="repetition">Repetition</label>
+                <select id="rem-repeat">
+                    <option value="None">None</option>
+                    <option value="Daily">Daily</option>
+                    <option value="Weekly">Weekly</option>
+                    <option value="Monthly">Monthly</option>
+                </select>
+
+                <button type="submit" class="btn btn-secondary" data-translate="add_reminder">Add Reminder</button>
+            </form>
+
+            <h3 data-translate="view_reminders" style="margin-top: 20px;">View Saved Reminders</h3>
+            <div id="saved-reminders"></div>
+        </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/checklist.js"></script>
+</body>
+
+</html>
